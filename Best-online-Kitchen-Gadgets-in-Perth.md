@@ -14,4 +14,4 @@ When browsing kitchen gadget stores near you in Perth, be sure to check out this
 
 <a href="https://ijselections.com/products/kitchen-utensils-egg-rack" rel="nofollow">Best Kitchen utensils egg rack near me in Perth</a>
 
-<a href="https://ijselections.com/pages/sports"rel="nofollow"> Best Sports items in Perth Australia Near Me</a>
+<a href="https://ijselections.com/collections/sports"rel="nofollow">Best Sports items in Perth Australia Near Me</a>
